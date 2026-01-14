@@ -2,8 +2,6 @@
 
 Bienvenido al repaso de Git
 
+Aca ira el Titulo del Proyecto
 
-
-
-
-Aqui ira el contenido luego
+Aqui ira el contenido
